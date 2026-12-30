@@ -1,8 +1,13 @@
-# sintesis-investigacion-inesia
+# Síntesis de investigación — inesIA
 
-Skill propia de inesIA en español de España, adaptada el 2026-12-30 de una
-idea de las skills oficiales de Anthropic (Apache-2.0), reescrita para los
-proyectos de inesIA. No es la skill original ni está afiliada a Anthropic.
+Skill propia de inesIA (https://inesia.cloud) para convertir comentarios,
+reseñas, encuestas o tablas en hallazgos priorizados por frecuencia e
+impacto, con denominador y confianza, y puerta de datos sucios antes de
+cualquier panel (`calidad_datos.py`: duplicados, clave, centinelas,
+fechas futuras, atípicos y suma reconciliada).
 
-Uso: copia `SKILL.md` a la carpeta de skills de tu agente y adáptala a tu
-contexto. Licencia MIT; atribución de la idea de origen a Anthropic.
+Texto y código propios en español de España, licencia MIT. Ideas
+adaptadas de Anthropic (Apache-2.0) y, el 2026-12-30, de
+`data-analytics` en https://github.com/openai/plugins (licencia
+propietaria: solo la idea, nada copiado ni instalado). SIN PUNTUAR;
+veredicto de Jose pendiente.
